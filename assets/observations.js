@@ -1,2 +1,2 @@
-// Intentional synthetic page error for operational validation only.
-throw new Error('SKKOP controlled synthetic Website Health fixture');
+// The same script remains present; the intentional error has been repaired.
+console.info('SKKOP synthetic validation: repaired');
